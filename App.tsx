@@ -184,7 +184,7 @@ function App() {
           
           <div className="flex flex-col items-center md:items-start">
             <p className="font-serif text-3xl font-bold mb-2">Le 25</p>
-            <p className="text-brand-red text-xs uppercase tracking-widest mb-4">Restaurant & Salon de thé</p>
+            <p className="text-brand-red text-xs uppercase tracking-widest mb-4">Restaurant / Pizzeria</p>
             <p className="text-gray-500 text-sm">
               Cuisine authentique au cœur de l'Étang-la-Ville.
             </p>
