@@ -57,7 +57,7 @@ export const INITIAL_MENU: MenuItem[] = [
     description: 'Préparé au couteau, frites maison.',
     price: 18.00,
     category: Category.FRENCH,
-    imageUrl: 'https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?auto=format&fit=crop&w=800&q=80',
+    imageUrl: '/images/plats/tartare-de-boeuf-charolais.jpg',
     available: true
   },
   // Desserts
@@ -76,7 +76,7 @@ export const INITIAL_MENU: MenuItem[] = [
     description: 'Cœur coulant, glace vanille artisanale.',
     price: 9.00,
     category: Category.DESSERT,
-    imageUrl: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476d?auto=format&fit=crop&w=800&q=80',
+    imageUrl: '/images/desserts/mi-cuit-chocolat.jpg',
     available: true
   }
 ];
