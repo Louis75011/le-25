@@ -1,0 +1,5 @@
+{
+  "name": "Le 25 - Commande en Ligne",
+  "description": "Site de commande à emporter et livraison pour le restaurant Le 25 à L'Étang-la-Ville. Inclut une interface client et un tableau de bord administrateur.",
+  "requestFramePermissions": []
+}
